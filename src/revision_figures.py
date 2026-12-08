@@ -48,7 +48,8 @@ def panel(ax, letter):
 
 
 def save(fig, name):
-    for ext, kw in (("pdf", {}), ("eps", {}), ("png", {"dpi": 600}), ("tiff", {"dpi": 1200})):
+    for ext, kw in (("pdf", {"metadata": {"CreationDate": None}}), ("eps", {}),
+                    ("png", {"dpi": 600}), ("tiff", {"dpi": 1200})):
         extra = {"pil_kwargs": {"compression": "tiff_lzw"}} if ext == "tiff" else {}
         fig.savefig(os.path.join(FIGURES, f"{name}.{ext}"), bbox_inches="tight", pad_inches=0.02,
                     **kw, **extra)
