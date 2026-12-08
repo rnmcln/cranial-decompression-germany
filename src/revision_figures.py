@@ -169,7 +169,7 @@ defs = [("Primary: arterial infarction with decompression", "Primary cohort", IN
         ("Excluding posterior fossa markers", "Excluding posterior fossa markers", ACCENT, "s", "white"),
         ("With coded brain compression or oedema", "With coded oedema", GREY, "^", GREY),
         ("Supratentorial access code present", "With supratentorial access code", GREY, "D", "white")]
-fig, ax = plt.subplots(figsize=(100 * MM, 66 * MM))
+fig, ax = plt.subplots(figsize=(140 * MM, 66 * MM))
 for k, (key, lab, col, m, mfc) in enumerate(defs):
     rr = {r["age_band"]: r for r in util if r["definition"] == key}
     off = (k - 1.5) * 0.09
@@ -184,7 +184,7 @@ ax.set_xticks(x)
 ax.set_xticklabels(LABELS, rotation=45, ha="right")
 ax.set_xlabel("Age (years)")
 ax.set_ylabel("Episodes per 1000 stroke episodes")
-ax.legend(loc="lower left", handletextpad=0.3, borderaxespad=0.2)
+ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), handletextpad=0.3, borderaxespad=0.2)
 save(fig, "figS1_definitions_by_age")
 
 # ---------------------------------------------------- Supplementary Figure S2
