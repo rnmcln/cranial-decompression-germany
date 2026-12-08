@@ -1,0 +1,1189 @@
+{
+ "age_profile": {
+  "<40": {
+   "episodes": 456,
+   "episodes_pct": 7.1,
+   "stroke_episodes": 26065,
+   "stroke_pct": 1.5,
+   "per_1000": 17.49,
+   "per_1000_lcl": 15.93,
+   "per_1000_ucl": 19.18,
+   "deaths": 67,
+   "mortality_pct": 14.7,
+   "mort_lcl": 11.7,
+   "mort_ucl": 18.2,
+   "transfers": 197,
+   "transfer_pct": 43.2,
+   "transfer_lcl": 38.7,
+   "transfer_ucl": 47.8,
+   "rehabilitation": 129,
+   "rehabilitation_pct": 28.3
+  },
+  "40-49": {
+   "episodes": 839,
+   "episodes_pct": 13.1,
+   "stroke_episodes": 52956,
+   "stroke_pct": 3.0,
+   "per_1000": 15.84,
+   "per_1000_lcl": 14.79,
+   "per_1000_ucl": 16.95,
+   "deaths": 156,
+   "mortality_pct": 18.6,
+   "mort_lcl": 16.1,
+   "mort_ucl": 21.4,
+   "transfers": 361,
+   "transfer_pct": 43.0,
+   "transfer_lcl": 39.7,
+   "transfer_ucl": 46.4,
+   "rehabilitation": 217,
+   "rehabilitation_pct": 25.9
+  },
+  "50-54": {
+   "episodes": 772,
+   "episodes_pct": 12.1,
+   "stroke_episodes": 62576,
+   "stroke_pct": 3.6,
+   "per_1000": 12.34,
+   "per_1000_lcl": 11.48,
+   "per_1000_ucl": 13.24,
+   "deaths": 147,
+   "mortality_pct": 19.0,
+   "mort_lcl": 16.4,
+   "mort_ucl": 22.0,
+   "transfers": 352,
+   "transfer_pct": 45.6,
+   "transfer_lcl": 42.1,
+   "transfer_ucl": 49.1,
+   "rehabilitation": 186,
+   "rehabilitation_pct": 24.1
+  },
+  "55-59": {
+   "episodes": 1127,
+   "episodes_pct": 17.7,
+   "stroke_episodes": 106699,
+   "stroke_pct": 6.1,
+   "per_1000": 10.56,
+   "per_1000_lcl": 9.95,
+   "per_1000_ucl": 11.2,
+   "deaths": 262,
+   "mortality_pct": 23.2,
+   "mort_lcl": 20.9,
+   "mort_ucl": 25.8,
+   "transfers": 472,
+   "transfer_pct": 41.9,
+   "transfer_lcl": 39.0,
+   "transfer_ucl": 44.8,
+   "rehabilitation": 260,
+   "rehabilitation_pct": 23.1
+  },
+  "60-64": {
+   "episodes": 1184,
+   "episodes_pct": 18.6,
+   "stroke_episodes": 148183,
+   "stroke_pct": 8.5,
+   "per_1000": 7.99,
+   "per_1000_lcl": 7.54,
+   "per_1000_ucl": 8.46,
+   "deaths": 334,
+   "mortality_pct": 28.2,
+   "mort_lcl": 25.7,
+   "mort_ucl": 30.8,
+   "transfers": 465,
+   "transfer_pct": 39.3,
+   "transfer_lcl": 36.5,
+   "transfer_ucl": 42.1,
+   "rehabilitation": 246,
+   "rehabilitation_pct": 20.8
+  },
+  "65-74": {
+   "episodes": 1570,
+   "episodes_pct": 24.6,
+   "stroke_episodes": 389959,
+   "stroke_pct": 22.3,
+   "per_1000": 4.03,
+   "per_1000_lcl": 3.83,
+   "per_1000_ucl": 4.23,
+   "deaths": 455,
+   "mortality_pct": 29.0,
+   "mort_lcl": 26.8,
+   "mort_ucl": 31.3,
+   "transfers": 645,
+   "transfer_pct": 41.1,
+   "transfer_lcl": 38.7,
+   "transfer_ucl": 43.5,
+   "rehabilitation": 285,
+   "rehabilitation_pct": 18.2
+  },
+  "75-79": {
+   "episodes": 291,
+   "episodes_pct": 4.6,
+   "stroke_episodes": 249951,
+   "stroke_pct": 14.3,
+   "per_1000": 1.16,
+   "per_1000_lcl": 1.03,
+   "per_1000_ucl": 1.31,
+   "deaths": 115,
+   "mortality_pct": 39.5,
+   "mort_lcl": 34.1,
+   "mort_ucl": 45.2,
+   "transfers": 84,
+   "transfer_pct": 28.9,
+   "transfer_lcl": 24.0,
+   "transfer_ucl": 34.3,
+   "rehabilitation": 57,
+   "rehabilitation_pct": 19.6
+  },
+  "80+": {
+   "episodes": 142,
+   "episodes_pct": 2.2,
+   "stroke_episodes": 713589,
+   "stroke_pct": 40.8,
+   "per_1000": 0.2,
+   "per_1000_lcl": 0.17,
+   "per_1000_ucl": 0.23,
+   "deaths": 61,
+   "mortality_pct": 43.0,
+   "mort_lcl": 35.1,
+   "mort_ucl": 51.2,
+   "transfers": 39,
+   "transfer_pct": 27.5,
+   "transfer_lcl": 20.8,
+   "transfer_ucl": 35.3,
+   "rehabilitation": 27,
+   "rehabilitation_pct": 19.0
+  },
+  "<60": {
+   "episodes": 3194,
+   "episodes_pct": 50.1,
+   "stroke_episodes": 248296,
+   "stroke_pct": 14.2,
+   "per_1000": 12.86,
+   "per_1000_lcl": 12.42,
+   "per_1000_ucl": 13.32,
+   "deaths": 632,
+   "mortality_pct": 19.8,
+   "mort_lcl": 18.4,
+   "mort_ucl": 21.2,
+   "transfers": 1382,
+   "transfer_pct": 43.3,
+   "transfer_lcl": 41.6,
+   "transfer_ucl": 45.0,
+   "rehabilitation": 792,
+   "rehabilitation_pct": 24.8
+  },
+  ">=60": {
+   "episodes": 3187,
+   "episodes_pct": 49.9,
+   "stroke_episodes": 1501682,
+   "stroke_pct": 85.8,
+   "per_1000": 2.12,
+   "per_1000_lcl": 2.05,
+   "per_1000_ucl": 2.2,
+   "deaths": 965,
+   "mortality_pct": 30.3,
+   "mort_lcl": 28.7,
+   "mort_ucl": 31.9,
+   "transfers": 1233,
+   "transfer_pct": 38.7,
+   "transfer_lcl": 37.0,
+   "transfer_ucl": 40.4,
+   "rehabilitation": 615,
+   "rehabilitation_pct": 19.3
+  },
+  "All ages": {
+   "episodes": 6381,
+   "episodes_pct": 100.0,
+   "stroke_episodes": 1749978,
+   "stroke_pct": 100.0,
+   "per_1000": 3.65,
+   "per_1000_lcl": 3.56,
+   "per_1000_ucl": 3.74,
+   "deaths": 1597,
+   "mortality_pct": 25.0,
+   "mort_lcl": 24.0,
+   "mort_ucl": 26.1,
+   "transfers": 2615,
+   "transfer_pct": 41.0,
+   "transfer_lcl": 39.8,
+   "transfer_ucl": 42.2,
+   "rehabilitation": 1407,
+   "rehabilitation_pct": 22.0
+  }
+ },
+ "util_ratio_lt60_vs_ge60": [
+  6.06,
+  5.77,
+  6.37
+ ],
+ "util_ratio_lt60_vs_75plus": [
+  28.6,
+  25.9,
+  31.6
+ ],
+ "stroke_share_ge60": 85.8,
+ "stroke_share_75plus": 55.1,
+ "cohort_share_ge60": 49.9,
+ "cohort_share_60_74": 43.2,
+ "cohort_share_75plus": 6.8,
+ "mortality_rr_ge60": [
+  1.53,
+  1.4,
+  1.67
+ ],
+ "mortality_rd_ge60_pp": [
+  10.5,
+  8.4,
+  12.6
+ ],
+ "totals": {
+  "episodes": 6381,
+  "stroke_episodes": 1749978,
+  "deaths": 1597,
+  "transfers": 2615,
+  "rehabilitation": 1407,
+  "mean_per_year": 912.0
+ },
+ "annual": {
+  "2019": {
+   "episodes": 940,
+   "male_pct": 58.8,
+   "los_mean": 24.5,
+   "los_sd": 28.9,
+   "aged_60plus_pct": 50.9,
+   "stroke_episodes": 258587,
+   "stroke_60plus_pct": 85.5,
+   "per_1000": 3.64,
+   "per_1000_lcl": 3.41,
+   "per_1000_ucl": 3.88,
+   "per_1000_age_standardised": 3.7,
+   "deaths": 206,
+   "mortality_pct": 21.9,
+   "transfers": 357,
+   "transfer_pct": 38.0,
+   "transfers_06_only": 356,
+   "rehabilitation": 257,
+   "rehabilitation_pct": 27.3,
+   "nursing": 12,
+   "nursing_pct": 1.3,
+   "other": 108,
+   "other_pct": 11.5,
+   "oedema_coded": 604,
+   "oedema_coded_pct": 64.3,
+   "thrombectomy": 373,
+   "thrombectomy_pct": 39.7
+  },
+  "2020": {
+   "episodes": 892,
+   "male_pct": 62.4,
+   "los_mean": 23.3,
+   "los_sd": 27.5,
+   "aged_60plus_pct": 48.2,
+   "stroke_episodes": 242949,
+   "stroke_60plus_pct": 85.4,
+   "per_1000": 3.67,
+   "per_1000_lcl": 3.43,
+   "per_1000_ucl": 3.92,
+   "per_1000_age_standardised": 3.68,
+   "deaths": 246,
+   "mortality_pct": 27.6,
+   "transfers": 334,
+   "transfer_pct": 37.4,
+   "transfers_06_only": 317,
+   "rehabilitation": 227,
+   "rehabilitation_pct": 25.4,
+   "nursing": 6,
+   "nursing_pct": 0.7,
+   "other": 79,
+   "other_pct": 8.9,
+   "oedema_coded": 580,
+   "oedema_coded_pct": 65.0,
+   "thrombectomy": 354,
+   "thrombectomy_pct": 39.7
+  },
+  "2021": {
+   "episodes": 968,
+   "male_pct": 60.6,
+   "los_mean": 26.9,
+   "los_sd": 32.7,
+   "aged_60plus_pct": 50.3,
+   "stroke_episodes": 246919,
+   "stroke_60plus_pct": 85.4,
+   "per_1000": 3.92,
+   "per_1000_lcl": 3.68,
+   "per_1000_ucl": 4.18,
+   "per_1000_age_standardised": 3.89,
+   "deaths": 232,
+   "mortality_pct": 24.0,
+   "transfers": 409,
+   "transfer_pct": 42.3,
+   "transfers_06_only": 404,
+   "rehabilitation": 209,
+   "rehabilitation_pct": 21.6,
+   "nursing": 17,
+   "nursing_pct": 1.8,
+   "other": 101,
+   "other_pct": 10.4,
+   "oedema_coded": 662,
+   "oedema_coded_pct": 68.4,
+   "thrombectomy": 405,
+   "thrombectomy_pct": 41.8
+  },
+  "2022": {
+   "episodes": 853,
+   "male_pct": 63.9,
+   "los_mean": 25.7,
+   "los_sd": 31.1,
+   "aged_60plus_pct": 49.8,
+   "stroke_episodes": 241638,
+   "stroke_60plus_pct": 85.7,
+   "per_1000": 3.53,
+   "per_1000_lcl": 3.3,
+   "per_1000_ucl": 3.78,
+   "per_1000_age_standardised": 3.51,
+   "deaths": 209,
+   "mortality_pct": 24.5,
+   "transfers": 345,
+   "transfer_pct": 40.4,
+   "transfers_06_only": 343,
+   "rehabilitation": 182,
+   "rehabilitation_pct": 21.3,
+   "nursing": 19,
+   "nursing_pct": 2.2,
+   "other": 98,
+   "other_pct": 11.5,
+   "oedema_coded": 556,
+   "oedema_coded_pct": 65.2,
+   "thrombectomy": 347,
+   "thrombectomy_pct": 40.7
+  },
+  "2023": {
+   "episodes": 935,
+   "male_pct": 64.6,
+   "los_mean": 24.2,
+   "los_sd": 30.9,
+   "aged_60plus_pct": 50.7,
+   "stroke_episodes": 249361,
+   "stroke_60plus_pct": 86.0,
+   "per_1000": 3.75,
+   "per_1000_lcl": 3.51,
+   "per_1000_ucl": 4.0,
+   "per_1000_age_standardised": 3.74,
+   "deaths": 227,
+   "mortality_pct": 24.3,
+   "transfers": 391,
+   "transfer_pct": 41.8,
+   "transfers_06_only": 389,
+   "rehabilitation": 204,
+   "rehabilitation_pct": 21.8,
+   "nursing": 15,
+   "nursing_pct": 1.6,
+   "other": 98,
+   "other_pct": 10.5,
+   "oedema_coded": 640,
+   "oedema_coded_pct": 68.4,
+   "thrombectomy": 443,
+   "thrombectomy_pct": 47.4
+  },
+  "2024": {
+   "episodes": 896,
+   "male_pct": 62.2,
+   "los_mean": 25.7,
+   "los_sd": 39.4,
+   "aged_60plus_pct": 49.3,
+   "stroke_episodes": 253847,
+   "stroke_60plus_pct": 86.2,
+   "per_1000": 3.53,
+   "per_1000_lcl": 3.3,
+   "per_1000_ucl": 3.77,
+   "per_1000_age_standardised": 3.51,
+   "deaths": 228,
+   "mortality_pct": 25.4,
+   "transfers": 384,
+   "transfer_pct": 42.9,
+   "transfers_06_only": 382,
+   "rehabilitation": 175,
+   "rehabilitation_pct": 19.5,
+   "nursing": 14,
+   "nursing_pct": 1.6,
+   "other": 95,
+   "other_pct": 10.6,
+   "oedema_coded": 610,
+   "oedema_coded_pct": 68.1,
+   "thrombectomy": 447,
+   "thrombectomy_pct": 49.9
+  },
+  "2025": {
+   "episodes": 897,
+   "male_pct": 65.3,
+   "los_mean": 26.6,
+   "los_sd": 35.3,
+   "aged_60plus_pct": 50.3,
+   "stroke_episodes": 256677,
+   "stroke_60plus_pct": 86.5,
+   "per_1000": 3.49,
+   "per_1000_lcl": 3.27,
+   "per_1000_ucl": 3.73,
+   "per_1000_age_standardised": 3.51,
+   "deaths": 249,
+   "mortality_pct": 27.8,
+   "transfers": 395,
+   "transfer_pct": 44.0,
+   "transfers_06_only": 390,
+   "rehabilitation": 153,
+   "rehabilitation_pct": 17.1,
+   "nursing": 20,
+   "nursing_pct": 2.2,
+   "other": 80,
+   "other_pct": 8.9,
+   "oedema_coded": 626,
+   "oedema_coded_pct": 69.8,
+   "thrombectomy": 481,
+   "thrombectomy_pct": 53.6
+  }
+ },
+ "male_pct": 62.5,
+ "los_mean_sd": [
+  25.3,
+  32.5
+ ],
+ "episodes_range": [
+  853,
+  968
+ ],
+ "per_1000_range": [
+  3.49,
+  3.92
+ ],
+ "std_per_1000_range": [
+  3.51,
+  3.89
+ ],
+ "per_1000_pooled": 3.65,
+ "trend_age_adjusted_rr_per_year": [
+  0.99,
+  0.978,
+  1.002,
+  0.98
+ ],
+ "trend_rr_per_year_lt60": [
+  1.002,
+  0.985,
+  1.019
+ ],
+ "trend_rr_per_year_ge60": [
+  0.979,
+  0.962,
+  0.996
+ ],
+ "trend_interaction_p": 0.058,
+ "trend_crude_rr_per_year": [
+  0.992,
+  0.977,
+  1.006,
+  1.49
+ ],
+ "trend_mortality": {
+  "first": 21.9,
+  "last": 27.8,
+  "z": 1.83,
+  "p": 0.068
+ },
+ "trend_transfer": {
+  "first": 38.0,
+  "last": 44.0,
+  "z": 3.29,
+  "p": 0.00099
+ },
+ "trend_rehabilitation": {
+  "first": 27.3,
+  "last": 17.1,
+  "z": -5.84,
+  "p": 5.3e-09
+ },
+ "trend_oedema_coded": {
+  "first": 64.3,
+  "last": 69.8,
+  "z": 2.76,
+  "p": 0.0058
+ },
+ "trend_thrombectomy": {
+  "first": 39.7,
+  "last": 53.6,
+  "z": 7.76,
+  "p": 8.7e-15
+ },
+ "decomposition_first_last": {
+  "from": "2019",
+  "to": "2025",
+  "episodes_from": 940,
+  "episodes_to": 897,
+  "change": -43.0,
+  "stroke_volume": -6.8,
+  "age_structure": 8.8,
+  "utilisation": -45.0
+ },
+ "decomposition_cumulative_yearly": {
+  "stroke_volume": -7.5,
+  "age_structure": 7.8,
+  "utilisation": -43.3
+ },
+ "alternative_definitions": {
+  "Primary: arterial infarction with decompression": {
+   "episodes": 6381,
+   "pct_of_primary": 100.0,
+   "aged_60plus_pct": 49.9,
+   "per_1000_all": 3.65,
+   "per_1000_lt60": 12.86,
+   "per_1000_ge60": 2.12,
+   "ratio_lt60_ge60": 6.06,
+   "ratio_lcl": 5.77,
+   "ratio_ucl": 6.37,
+   "deaths": 1597,
+   "mortality_pct": 25.0,
+   "mortality_lt60": 19.8,
+   "mortality_ge60": 30.3,
+   "transfer_pct": 41.0
+  },
+  "With coded brain compression or oedema": {
+   "episodes": 4278,
+   "pct_of_primary": 67.0,
+   "aged_60plus_pct": 48.8,
+   "per_1000_all": 2.44,
+   "per_1000_lt60": 8.82,
+   "per_1000_ge60": 1.39,
+   "ratio_lt60_ge60": 6.34,
+   "ratio_lcl": 5.97,
+   "ratio_ucl": 6.74,
+   "deaths": 1143,
+   "mortality_pct": 26.7,
+   "mortality_lt60": 22.1,
+   "mortality_ge60": 31.6,
+   "transfer_pct": 40.0
+  },
+  "Without coded brain compression or oedema": {
+   "episodes": 2103,
+   "pct_of_primary": 33.0,
+   "aged_60plus_pct": 52.3,
+   "per_1000_all": 1.2,
+   "per_1000_lt60": 4.04,
+   "per_1000_ge60": 0.73,
+   "ratio_lt60_ge60": 5.53,
+   "ratio_lcl": 5.07,
+   "ratio_ucl": 6.02,
+   "deaths": 454,
+   "mortality_pct": 21.6,
+   "mortality_lt60": 14.8,
+   "mortality_ge60": 27.8,
+   "transfer_pct": 42.9
+  },
+  "Excluding posterior fossa markers": {
+   "episodes": 5557,
+   "pct_of_primary": 87.1,
+   "aged_60plus_pct": 48.0,
+   "per_1000_all": 3.18,
+   "per_1000_lt60": 11.64,
+   "per_1000_ge60": 1.78,
+   "ratio_lt60_ge60": 6.55,
+   "ratio_lcl": 6.21,
+   "ratio_ucl": 6.9,
+   "deaths": 1422,
+   "mortality_pct": 25.6,
+   "mortality_lt60": 20.1,
+   "mortality_ge60": 31.6,
+   "transfer_pct": 41.9
+  },
+  "Posterior fossa marker present": {
+   "episodes": 824,
+   "pct_of_primary": 12.9,
+   "aged_60plus_pct": 63.0,
+   "per_1000_all": 0.47,
+   "per_1000_lt60": 1.23,
+   "per_1000_ge60": 0.35,
+   "ratio_lt60_ge60": 3.55,
+   "ratio_lcl": 3.09,
+   "ratio_ucl": 4.09,
+   "deaths": 175,
+   "mortality_pct": 21.2,
+   "mortality_lt60": 17.0,
+   "mortality_ge60": 23.7,
+   "transfer_pct": 34.8
+  },
+  "Supratentorial access code present": {
+   "episodes": 2830,
+   "pct_of_primary": 44.4,
+   "aged_60plus_pct": 46.9,
+   "per_1000_all": 1.62,
+   "per_1000_lt60": 6.05,
+   "per_1000_ge60": 0.88,
+   "ratio_lt60_ge60": 6.84,
+   "ratio_lcl": 6.35,
+   "ratio_ucl": 7.36,
+   "deaths": 714,
+   "mortality_pct": 25.2,
+   "mortality_lt60": 19.9,
+   "mortality_ge60": 31.2,
+   "transfer_pct": 42.8
+  }
+ },
+ "posterior_union_suppression_bound_total": 0,
+ "posterior_union_bounds": {
+  "deaths": [
+   175,
+   169,
+   187
+  ],
+  "transfers": [
+   287,
+   284,
+   290
+  ],
+  "mortality_excluding_posterior_pct": [
+   25.6,
+   25.7,
+   25.4
+  ],
+  "mortality_posterior_pct": [
+   21.2,
+   20.5,
+   22.7
+  ]
+ },
+ "posterior_by_year": {
+  "2019": {
+   "suboccipital_access": 119,
+   "G46.4": 11,
+   "both": 7,
+   "union": 123,
+   "union_pct": 13.1
+  },
+  "2020": {
+   "suboccipital_access": 96,
+   "G46.4": 19,
+   "both": 10,
+   "union": 105,
+   "union_pct": 11.8
+  },
+  "2021": {
+   "suboccipital_access": 133,
+   "G46.4": 28,
+   "both": 16,
+   "union": 145,
+   "union_pct": 15.0
+  },
+  "2022": {
+   "suboccipital_access": 116,
+   "G46.4": 25,
+   "both": 21,
+   "union": 120,
+   "union_pct": 14.1
+  },
+  "2023": {
+   "suboccipital_access": 110,
+   "G46.4": 19,
+   "both": 13,
+   "union": 116,
+   "union_pct": 12.4
+  },
+  "2024": {
+   "suboccipital_access": 93,
+   "G46.4": 25,
+   "both": 18,
+   "union": 100,
+   "union_pct": 11.2
+  },
+  "2025": {
+   "suboccipital_access": 104,
+   "G46.4": 29,
+   "both": 18,
+   "union": 115,
+   "union_pct": 12.8
+  }
+ },
+ "supratentorial_by_year": {
+  "2019": {
+   "n": 422,
+   "pct": 44.9
+  },
+  "2020": {
+   "n": 365,
+   "pct": 40.9
+  },
+  "2021": {
+   "n": 414,
+   "pct": 42.8
+  },
+  "2022": {
+   "n": 366,
+   "pct": 42.9
+  },
+  "2023": {
+   "n": 395,
+   "pct": 42.2
+  },
+  "2024": {
+   "n": 416,
+   "pct": 46.4
+  },
+  "2025": {
+   "n": 452,
+   "pct": 50.4
+  }
+ },
+ "oedema": {
+  "<40": {
+   "strokes": 797,
+   "operated": 320,
+   "pct": 40.2,
+   "lcl": 36.8,
+   "ucl": 43.6,
+   "coded_share": 70.2
+  },
+  "40-49": {
+   "strokes": 1556,
+   "operated": 581,
+   "pct": 37.3,
+   "lcl": 35.0,
+   "ucl": 39.8,
+   "coded_share": 69.2
+  },
+  "50-54": {
+   "strokes": 1535,
+   "operated": 517,
+   "pct": 33.7,
+   "lcl": 31.4,
+   "ucl": 36.1,
+   "coded_share": 67.0
+  },
+  "55-59": {
+   "strokes": 2475,
+   "operated": 772,
+   "pct": 31.2,
+   "lcl": 29.4,
+   "ucl": 33.0,
+   "coded_share": 68.5
+  },
+  "60-64": {
+   "strokes": 3029,
+   "operated": 806,
+   "pct": 26.6,
+   "lcl": 25.1,
+   "ucl": 28.2,
+   "coded_share": 68.1
+  },
+  "65-74": {
+   "strokes": 6479,
+   "operated": 1003,
+   "pct": 15.5,
+   "lcl": 14.6,
+   "ucl": 16.4,
+   "coded_share": 63.9
+  },
+  "75-79": {
+   "strokes": 3434,
+   "operated": 191,
+   "pct": 5.6,
+   "lcl": 4.8,
+   "ucl": 6.4,
+   "coded_share": 65.6
+  },
+  "80+": {
+   "strokes": 8663,
+   "operated": 88,
+   "pct": 1.0,
+   "lcl": 0.8,
+   "ucl": 1.2,
+   "coded_share": 62.0
+  },
+  "<60": {
+   "strokes": 6363,
+   "operated": 2190,
+   "pct": 34.4,
+   "lcl": 33.3,
+   "ucl": 35.6,
+   "coded_share": 68.6
+  },
+  ">=60": {
+   "strokes": 21605,
+   "operated": 2088,
+   "pct": 9.7,
+   "lcl": 9.3,
+   "ucl": 10.1,
+   "coded_share": 65.5
+  },
+  "All ages": {
+   "strokes": 27968,
+   "operated": 4278,
+   "pct": 15.3,
+   "lcl": 14.9,
+   "ucl": 15.7,
+   "coded_share": 67.0
+  }
+ },
+ "oedema_ratio_lt60_vs_ge60": 3.6,
+ "oedema_coded_share_range": [
+  64.3,
+  69.8
+ ],
+ "reperfusion": {
+  "2019": [
+   16129,
+   373,
+   23.1,
+   242458,
+   567,
+   2.34,
+   9.9,
+   8.7,
+   11.3,
+   6.2
+  ],
+  "2020": [
+   16693,
+   354,
+   21.2,
+   226256,
+   538,
+   2.38,
+   8.9,
+   7.8,
+   10.2,
+   6.9
+  ],
+  "2021": [
+   18245,
+   405,
+   22.2,
+   228674,
+   563,
+   2.46,
+   9.0,
+   7.9,
+   10.2,
+   7.4
+  ],
+  "2022": [
+   17656,
+   347,
+   19.7,
+   223982,
+   506,
+   2.26,
+   8.7,
+   7.6,
+   10.0,
+   7.3
+  ],
+  "2023": [
+   20859,
+   443,
+   21.2,
+   228502,
+   492,
+   2.15,
+   9.9,
+   8.7,
+   11.2,
+   8.4
+  ],
+  "2024": [
+   22153,
+   447,
+   20.2,
+   231694,
+   449,
+   1.94,
+   10.4,
+   9.1,
+   11.9,
+   8.7
+  ],
+  "2025": [
+   22138,
+   481,
+   21.7,
+   234539,
+   416,
+   1.77,
+   12.2,
+   10.7,
+   14.0,
+   8.6
+  ],
+  "Pooled": [
+   133873,
+   2850,
+   21.3,
+   1616105,
+   3531,
+   2.18,
+   9.7,
+   9.3,
+   10.2,
+   7.6
+  ]
+ },
+ "reperfusion_by_age_per_1000": {
+  "<40": [
+   109.9,
+   9.31
+  ],
+  "40-49": [
+   102.4,
+   8.26
+  ],
+  "50-54": [
+   78.0,
+   7.06
+  ],
+  "55-59": [
+   64.3,
+   6.24
+  ],
+  "60-64": [
+   46.8,
+   4.86
+  ],
+  "65-74": [
+   23.2,
+   2.51
+  ],
+  "75-79": [
+   5.1,
+   0.85
+  ],
+  "80+": [
+   0.6,
+   0.17
+  ]
+ },
+ "trend_decompression_among_thrombectomy": {
+  "z": -1.18,
+  "p": 0.24
+ },
+ "transfer_scenarios": {
+  "<40": [
+   456,
+   67,
+   197,
+   14.7,
+   16.9,
+   19.0,
+   23.3,
+   27.7,
+   36.3,
+   57.9
+  ],
+  "40-49": [
+   839,
+   156,
+   361,
+   18.6,
+   20.7,
+   22.9,
+   27.2,
+   31.5,
+   40.1,
+   61.6
+  ],
+  "50-54": [
+   772,
+   147,
+   352,
+   19.0,
+   21.3,
+   23.6,
+   28.2,
+   32.7,
+   41.8,
+   64.6
+  ],
+  "55-59": [
+   1127,
+   262,
+   472,
+   23.2,
+   25.3,
+   27.4,
+   31.6,
+   35.8,
+   44.2,
+   65.1
+  ],
+  "60-64": [
+   1184,
+   334,
+   465,
+   28.2,
+   30.2,
+   32.1,
+   36.1,
+   40.0,
+   47.8,
+   67.5
+  ],
+  "65-74": [
+   1570,
+   455,
+   645,
+   29.0,
+   31.0,
+   33.1,
+   37.2,
+   41.3,
+   49.5,
+   70.1
+  ],
+  "75-79": [
+   291,
+   115,
+   84,
+   39.5,
+   41.0,
+   42.4,
+   45.3,
+   48.2,
+   54.0,
+   68.4
+  ],
+  "80+": [
+   142,
+   61,
+   39,
+   43.0,
+   44.3,
+   45.7,
+   48.5,
+   51.2,
+   56.7,
+   70.4
+  ],
+  "<60": [
+   3194,
+   632,
+   1382,
+   19.8,
+   22.0,
+   24.1,
+   28.4,
+   32.8,
+   41.4,
+   63.1
+  ],
+  ">=60": [
+   3187,
+   965,
+   1233,
+   30.3,
+   32.2,
+   34.1,
+   38.0,
+   41.9,
+   49.6,
+   69.0
+  ],
+  "All ages": [
+   6381,
+   1597,
+   2615,
+   25.0,
+   27.1,
+   29.1,
+   33.2,
+   37.3,
+   45.5,
+   66.0
+  ]
+ },
+ "transfer_tipping": {
+  "m_lt60": 19.8,
+  "t_lt60": 43.3,
+  "m_ge60": 30.3,
+  "t_ge60": 38.7,
+  "delta_at_q0_pp": 10.5,
+  "q_young_needed_if_q_old_0": 24.2,
+  "q_young_needed_if_q_old_equal_any": 229.1,
+  "q_young_minus_q_old_needed_if_q_old_20": 22.1
+ },
+ "register_markers": {
+  "8-924": {
+   "pooled": 2564,
+   "pct": 40.2
+  },
+  "5-022.00": {
+   "pooled": 1465,
+   "pct": 23.0
+  },
+  "8-701": {
+   "pooled": 4003,
+   "pct": 62.7
+  },
+  "G93.6": {
+   "pooled": 3915,
+   "pct": 61.4
+  },
+  "G93.5": {
+   "pooled": 1156,
+   "pct": 18.1
+  },
+  "G46.0": {
+   "pooled": 496,
+   "pct": 7.8
+  },
+  "G46.4": {
+   "pooled": 156,
+   "pct": 2.4
+  },
+  "G91.1": {
+   "pooled": 680,
+   "pct": 10.7
+  },
+  "5-010.10": {
+   "pooled": 1870,
+   "pct": 29.3
+  },
+  "5-010.00": {
+   "pooled": 720,
+   "pct": 11.3
+  },
+  "5-010.13": {
+   "pooled": 125,
+   "pct": 2.0
+  },
+  "5-010.14": {
+   "pooled": 536,
+   "pct": 8.4
+  },
+  "5-010.04": {
+   "pooled": 258,
+   "pct": 4.0
+  },
+  "5-015.20": {
+   "pooled": 272,
+   "pct": 4.3
+  }
+ },
+ "pdx_share": {
+  "---": 0.1,
+  "I63.0": 9.7,
+  "I63.1": 5.5,
+  "I63.2": 4.7,
+  "I63.3": 24.7,
+  "I63.4": 31.1,
+  "I63.5": 18.5,
+  "I63.8": 5.1,
+  "I63.9": 0.6
+ },
+ "pdx_cerebral_artery_share": 74.3,
+ "pdx_precerebral_share": 19.9,
+ "venous_I63_6": {
+  "2019": "S",
+  "2020": "S",
+  "2021": 7,
+  "2022": "S",
+  "2023": "S",
+  "2024": "S",
+  "2025": "S"
+ },
+ "venous_denominator_pooled_2019_2024": 884,
+ "checks_failed": []
+}

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or the extracted counts, please cite this repository."
-title: "Cranial decompression for ischaemic stroke in Germany, 2019-2024: code and extracted aggregate counts"
+title: "Decompressive surgery for arterial ischaemic stroke in Germany, 2019-2025: code and extracted aggregate counts"
 type: software
 authors:
   - family-names: "Lawson McLean"
@@ -9,9 +9,9 @@ authors:
     affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
 repository-code: "https://github.com/rnmcln/cranial-decompression-germany"
 license: MIT
-version: "1.2.0"
+version: "2.0.0"
 doi: "10.5281/zenodo.24236654"
-date-released: "2026-11-15"
+date-released: "2026-12-08"
 keywords:
   - ischaemic stroke
   - decompressive craniectomy

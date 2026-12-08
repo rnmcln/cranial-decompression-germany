@@ -1,0 +1,325 @@
+check,passed,detail
+2019 A01 age bands sum to total,True,258587 vs 258587
+2019 A02 age bands sum to total,True,940 vs 940
+2019 A03 age bands sum to total,True,206 vs 206
+2019 A04 age bands sum to total,True,357 vs 357
+2019 A05 age bands sum to total,True,257 vs 257
+2019 A06 age bands sum to total,True,12 vs 12
+2019 A07 age bands sum to total,True,356 vs 356
+2019 E01 age bands sum to total,True,4120 vs 4120
+2019 E02 age bands sum to total,True,604 vs 604
+2019 E03 age bands sum to total,True,144 vs 144
+2019 E04 age bands sum to total,True,214 vs 214
+2019 PS age bands sum to total,True,119 vs 119
+2019 PS7 age bands sum to total,True,23 vs 23
+2019 PSTR age bands sum to total,True,47 vs 47
+2019 PG age bands sum to total,True,11 vs 11
+2019 PG7 age bands sum to total,True,5 vs 5
+2019 PGS age bands sum to total,True,7 vs 7
+2019 H age bands sum to total,True,422 vs 422
+2019 H7 age bands sum to total,True,93 vs 93
+2019 HTR age bands sum to total,True,160 vs 160
+2019 T01 age bands sum to total,True,16129 vs 16129
+2019 T02 age bands sum to total,True,373 vs 373
+2019 cohort below denominator,True,
+2019 A03 nested in A02,True,
+2019 A04 nested in A02,True,
+2019 A05 nested in A02,True,
+2019 A06 nested in A02,True,
+2019 A07 nested in A02,True,
+2019 E02 nested in A02,True,
+2019 PS nested in A02,True,
+2019 PG nested in A02,True,
+2019 H nested in A02,True,
+2019 T02 nested in A02,True,
+2019 E02 within E01,True,
+2019 E03 within E02 and A03,True,
+2019 E04 within E02 and A04,True,
+2019 transfer 06 within 06/08/29,True,
+2019 dispositions do not exceed total,True,
+2019 PGS within PS and PG,True,
+2019 T02 within T01 and A02,True,
+2020 A01 age bands sum to total,True,242949 vs 242949
+2020 A02 age bands sum to total,True,892 vs 892
+2020 A03 age bands sum to total,True,246 vs 246
+2020 A04 age bands sum to total,True,334 vs 334
+2020 A05 age bands sum to total,True,227 vs 227
+2020 A06 age bands sum to total,True,6 vs 6
+2020 A07 age bands sum to total,True,317 vs 317
+2020 E01 age bands sum to total,True,3880 vs 3880
+2020 E02 age bands sum to total,True,580 vs 580
+2020 E03 age bands sum to total,True,174 vs 174
+2020 E04 age bands sum to total,True,205 vs 205
+2020 PS age bands sum to total,True,96 vs 96
+2020 PS7 age bands sum to total,True,23 vs 23
+2020 PSTR age bands sum to total,True,22 vs 22
+2020 PG age bands sum to total,True,19 vs 19
+2020 PGTR age bands sum to total,True,5 vs 5
+2020 PGS age bands sum to total,True,10 vs 10
+2020 H age bands sum to total,True,365 vs 365
+2020 H7 age bands sum to total,True,105 vs 105
+2020 HTR age bands sum to total,True,138 vs 138
+2020 T01 age bands sum to total,True,16693 vs 16693
+2020 T02 age bands sum to total,True,354 vs 354
+2020 cohort below denominator,True,
+2020 A03 nested in A02,True,
+2020 A04 nested in A02,True,
+2020 A05 nested in A02,True,
+2020 A06 nested in A02,True,
+2020 A07 nested in A02,True,
+2020 E02 nested in A02,True,
+2020 PS nested in A02,True,
+2020 PG nested in A02,True,
+2020 H nested in A02,True,
+2020 T02 nested in A02,True,
+2020 E02 within E01,True,
+2020 E03 within E02 and A03,True,
+2020 E04 within E02 and A04,True,
+2020 transfer 06 within 06/08/29,True,
+2020 dispositions do not exceed total,True,
+2020 PGS within PS and PG,True,
+2020 T02 within T01 and A02,True,
+2021 A01 age bands sum to total,True,246919 vs 246919
+2021 A02 age bands sum to total,True,968 vs 968
+2021 A03 age bands sum to total,True,232 vs 232
+2021 A04 age bands sum to total,True,409 vs 409
+2021 A05 age bands sum to total,True,209 vs 209
+2021 A06 age bands sum to total,True,17 vs 17
+2021 A07 age bands sum to total,True,404 vs 404
+2021 E01 age bands sum to total,True,4184 vs 4184
+2021 E02 age bands sum to total,True,662 vs 662
+2021 E03 age bands sum to total,True,165 vs 165
+2021 E04 age bands sum to total,True,274 vs 274
+2021 PS age bands sum to total,True,133 vs 133
+2021 PS7 age bands sum to total,True,32 vs 32
+2021 PSTR age bands sum to total,True,45 vs 45
+2021 PG age bands sum to total,True,28 vs 28
+2021 PGTR age bands sum to total,True,11 vs 11
+2021 PGS age bands sum to total,True,16 vs 16
+2021 PGSTR age bands sum to total,True,8 vs 8
+2021 H age bands sum to total,True,414 vs 414
+2021 H7 age bands sum to total,True,97 vs 97
+2021 HTR age bands sum to total,True,185 vs 185
+2021 T01 age bands sum to total,True,18245 vs 18245
+2021 T02 age bands sum to total,True,405 vs 405
+2021 V02 age bands sum to total,True,7 vs 7
+2021 cohort below denominator,True,
+2021 A03 nested in A02,True,
+2021 A04 nested in A02,True,
+2021 A05 nested in A02,True,
+2021 A06 nested in A02,True,
+2021 A07 nested in A02,True,
+2021 E02 nested in A02,True,
+2021 PS nested in A02,True,
+2021 PG nested in A02,True,
+2021 H nested in A02,True,
+2021 T02 nested in A02,True,
+2021 E02 within E01,True,
+2021 E03 within E02 and A03,True,
+2021 E04 within E02 and A04,True,
+2021 transfer 06 within 06/08/29,True,
+2021 dispositions do not exceed total,True,
+2021 PGS within PS and PG,True,
+2021 T02 within T01 and A02,True,
+2022 A01 age bands sum to total,True,241638 vs 241638
+2022 A02 age bands sum to total,True,853 vs 853
+2022 A03 age bands sum to total,True,209 vs 209
+2022 A04 age bands sum to total,True,345 vs 345
+2022 A05 age bands sum to total,True,182 vs 182
+2022 A06 age bands sum to total,True,19 vs 19
+2022 A07 age bands sum to total,True,343 vs 343
+2022 E01 age bands sum to total,True,3828 vs 3828
+2022 E02 age bands sum to total,True,556 vs 556
+2022 E03 age bands sum to total,True,151 vs 151
+2022 E04 age bands sum to total,True,209 vs 209
+2022 PS age bands sum to total,True,116 vs 116
+2022 PS7 age bands sum to total,True,20 vs 20
+2022 PSTR age bands sum to total,True,37 vs 37
+2022 PG age bands sum to total,True,25 vs 25
+2022 PGTR age bands sum to total,True,10 vs 10
+2022 PGS age bands sum to total,True,21 vs 21
+2022 PGSTR age bands sum to total,True,9 vs 9
+2022 H age bands sum to total,True,366 vs 366
+2022 H7 age bands sum to total,True,82 vs 82
+2022 HTR age bands sum to total,True,169 vs 169
+2022 T01 age bands sum to total,True,17656 vs 17656
+2022 T02 age bands sum to total,True,347 vs 347
+2022 cohort below denominator,True,
+2022 A03 nested in A02,True,
+2022 A04 nested in A02,True,
+2022 A05 nested in A02,True,
+2022 A06 nested in A02,True,
+2022 A07 nested in A02,True,
+2022 E02 nested in A02,True,
+2022 PS nested in A02,True,
+2022 PG nested in A02,True,
+2022 H nested in A02,True,
+2022 T02 nested in A02,True,
+2022 E02 within E01,True,
+2022 E03 within E02 and A03,True,
+2022 E04 within E02 and A04,True,
+2022 transfer 06 within 06/08/29,True,
+2022 dispositions do not exceed total,True,
+2022 PGS within PS and PG,True,
+2022 T02 within T01 and A02,True,
+2023 A01 age bands sum to total,True,249361 vs 249361
+2023 A02 age bands sum to total,True,935 vs 935
+2023 A03 age bands sum to total,True,227 vs 227
+2023 A04 age bands sum to total,True,391 vs 391
+2023 A05 age bands sum to total,True,204 vs 204
+2023 A06 age bands sum to total,True,15 vs 15
+2023 A07 age bands sum to total,True,389 vs 389
+2023 E01 age bands sum to total,True,4064 vs 4064
+2023 E02 age bands sum to total,True,640 vs 640
+2023 E03 age bands sum to total,True,174 vs 174
+2023 E04 age bands sum to total,True,250 vs 250
+2023 PS age bands sum to total,True,110 vs 110
+2023 PS7 age bands sum to total,True,25 vs 25
+2023 PSTR age bands sum to total,True,43 vs 43
+2023 PG age bands sum to total,True,19 vs 19
+2023 PG7 age bands sum to total,True,5 vs 5
+2023 PGTR age bands sum to total,True,6 vs 6
+2023 PGS age bands sum to total,True,13 vs 13
+2023 PGSTR age bands sum to total,True,5 vs 5
+2023 H age bands sum to total,True,395 vs 395
+2023 H7 age bands sum to total,True,104 vs 104
+2023 HTR age bands sum to total,True,165 vs 165
+2023 T01 age bands sum to total,True,20859 vs 20859
+2023 T02 age bands sum to total,True,443 vs 443
+2023 cohort below denominator,True,
+2023 A03 nested in A02,True,
+2023 A04 nested in A02,True,
+2023 A05 nested in A02,True,
+2023 A06 nested in A02,True,
+2023 A07 nested in A02,True,
+2023 E02 nested in A02,True,
+2023 PS nested in A02,True,
+2023 PG nested in A02,True,
+2023 H nested in A02,True,
+2023 T02 nested in A02,True,
+2023 E02 within E01,True,
+2023 E03 within E02 and A03,True,
+2023 E04 within E02 and A04,True,
+2023 transfer 06 within 06/08/29,True,
+2023 dispositions do not exceed total,True,
+2023 PGS within PS and PG,True,
+2023 T02 within T01 and A02,True,
+2024 A01 age bands sum to total,True,253847 vs 253847
+2024 A02 age bands sum to total,True,896 vs 896
+2024 A03 age bands sum to total,True,228 vs 228
+2024 A04 age bands sum to total,True,384 vs 384
+2024 A05 age bands sum to total,True,175 vs 175
+2024 A06 age bands sum to total,True,14 vs 14
+2024 A07 age bands sum to total,True,382 vs 382
+2024 E01 age bands sum to total,True,4010 vs 4010
+2024 E02 age bands sum to total,True,610 vs 610
+2024 E03 age bands sum to total,True,155 vs 155
+2024 E04 age bands sum to total,True,270 vs 270
+2024 PS age bands sum to total,True,93 vs 93
+2024 PS7 age bands sum to total,True,18 vs 18
+2024 PSTR age bands sum to total,True,37 vs 37
+2024 PG age bands sum to total,True,25 vs 25
+2024 PGTR age bands sum to total,True,8 vs 8
+2024 PGS age bands sum to total,True,18 vs 18
+2024 PGSTR age bands sum to total,True,7 vs 7
+2024 H age bands sum to total,True,416 vs 416
+2024 H7 age bands sum to total,True,109 vs 109
+2024 HTR age bands sum to total,True,185 vs 185
+2024 T01 age bands sum to total,True,22153 vs 22153
+2024 T02 age bands sum to total,True,447 vs 447
+2024 cohort below denominator,True,
+2024 A03 nested in A02,True,
+2024 A04 nested in A02,True,
+2024 A05 nested in A02,True,
+2024 A06 nested in A02,True,
+2024 A07 nested in A02,True,
+2024 E02 nested in A02,True,
+2024 PS nested in A02,True,
+2024 PG nested in A02,True,
+2024 H nested in A02,True,
+2024 T02 nested in A02,True,
+2024 E02 within E01,True,
+2024 E03 within E02 and A03,True,
+2024 E04 within E02 and A04,True,
+2024 transfer 06 within 06/08/29,True,
+2024 dispositions do not exceed total,True,
+2024 PGS within PS and PG,True,
+2024 T02 within T01 and A02,True,
+2025 A01 age bands sum to total,True,256677 vs 256677
+2025 A02 age bands sum to total,True,897 vs 897
+2025 A03 age bands sum to total,True,249 vs 249
+2025 A04 age bands sum to total,True,395 vs 395
+2025 A05 age bands sum to total,True,153 vs 153
+2025 A06 age bands sum to total,True,20 vs 20
+2025 A07 age bands sum to total,True,390 vs 390
+2025 E01 age bands sum to total,True,3882 vs 3882
+2025 E02 age bands sum to total,True,626 vs 626
+2025 E03 age bands sum to total,True,180 vs 180
+2025 E04 age bands sum to total,True,291 vs 291
+2025 PS age bands sum to total,True,104 vs 104
+2025 PS7 age bands sum to total,True,24 vs 24
+2025 PSTR age bands sum to total,True,42 vs 42
+2025 PG age bands sum to total,True,29 vs 29
+2025 PG7 age bands sum to total,True,6 vs 6
+2025 PGTR age bands sum to total,True,10 vs 10
+2025 PGS age bands sum to total,True,18 vs 18
+2025 PGS7 age bands sum to total,True,6 vs 6
+2025 PGSTR age bands sum to total,True,7 vs 7
+2025 H age bands sum to total,True,452 vs 452
+2025 H7 age bands sum to total,True,124 vs 124
+2025 HTR age bands sum to total,True,208 vs 208
+2025 T01 age bands sum to total,True,22138 vs 22138
+2025 T02 age bands sum to total,True,481 vs 481
+2025 cohort below denominator,True,
+2025 A03 nested in A02,True,
+2025 A04 nested in A02,True,
+2025 A05 nested in A02,True,
+2025 A06 nested in A02,True,
+2025 A07 nested in A02,True,
+2025 E02 nested in A02,True,
+2025 PS nested in A02,True,
+2025 PG nested in A02,True,
+2025 H nested in A02,True,
+2025 T02 nested in A02,True,
+2025 E02 within E01,True,
+2025 E03 within E02 and A03,True,
+2025 E04 within E02 and A04,True,
+2025 transfer 06 within 06/08/29,True,
+2025 dispositions do not exceed total,True,
+2025 PGS within PS and PG,True,
+2025 T02 within T01 and A02,True,
+pooled band sums equal totals,True,
+decomposition 2019-2020 reproduces counts,True,
+decomposition 2019-2020 sums,True,
+decomposition 2020-2021 reproduces counts,True,
+decomposition 2020-2021 sums,True,
+decomposition 2021-2022 reproduces counts,True,
+decomposition 2021-2022 sums,True,
+decomposition 2022-2023 reproduces counts,True,
+decomposition 2022-2023 sums,True,
+decomposition 2023-2024 reproduces counts,True,
+decomposition 2023-2024 sums,True,
+decomposition 2024-2025 reproduces counts,True,
+decomposition 2024-2025 sums,True,
+decomposition 2019-2025 reproduces counts,True,
+decomposition 2019-2025 sums,True,
+posterior union bounds contain main estimate,True,
+2019 principal-diagnosis register sums to cohort,True,940 vs 940
+2020 principal-diagnosis register sums to cohort,True,892 vs 892
+2021 principal-diagnosis register sums to cohort,True,968 vs 968
+2022 principal-diagnosis register sums to cohort,True,853 vs 853
+2023 principal-diagnosis register sums to cohort,True,935 vs 935
+2024 principal-diagnosis register sums to cohort,True,896 vs 896
+2025 principal-diagnosis register sums to cohort,True,897 vs 897
+2019 arterial + venous decompression = v1 cohort,True,941 vs 940
+2019 v1 denominator exceeds arterial denominator,True,
+2020 arterial + venous decompression = v1 cohort,True,893 vs 892
+2020 v1 denominator exceeds arterial denominator,True,
+2021 arterial + venous decompression = v1 cohort,True,975 vs 968
+2021 v1 denominator exceeds arterial denominator,True,
+2022 arterial + venous decompression = v1 cohort,True,855 vs 853
+2022 v1 denominator exceeds arterial denominator,True,
+2023 arterial + venous decompression = v1 cohort,True,937 vs 935
+2023 v1 denominator exceeds arterial denominator,True,
+2024 arterial + venous decompression = v1 cohort,True,897 vs 896
+2024 v1 denominator exceeds arterial denominator,True,

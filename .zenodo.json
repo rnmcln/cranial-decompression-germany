@@ -1,7 +1,7 @@
 {
-  "title": "Cranial decompression for ischaemic stroke in Germany, 2019-2024: code and extracted aggregate counts",
+  "title": "Decompressive surgery for arterial ischaemic stroke in Germany, 2019-2025: code and extracted aggregate counts",
   "upload_type": "software",
-  "description": "<p>Code and extracted aggregate counts for a descriptive study of cranial decompression (OPS 5-012.0) with a primary diagnosis of cerebral infarction (ICD-10-GM I63) in Germany, 2019 to 2024, using nationwide inpatient billing data published in the InEK DatenBrowser. The repository reproduces the age distribution, age-specific utilisation relative to all primary-I63 inpatient episodes and to those with coded cerebral oedema or brain compression, in-hospital mortality by age band, discharge disposition by year and age, reperfusion treatment coded in the same episode, and temporal trends. No individual-level data are included.</p>",
+  "description": "<p>Code and extracted aggregate counts for a descriptive study of decompressive surgery (OPS 5-012.0) for arterial ischaemic stroke (principal diagnosis ICD-10-GM I63.0 to I63.5, I63.8, I63.9) in Germany, 2019 to 2025, using nationwide hospital discharge data published in the InEK DatenBrowser. The repository rebuilds the age distribution, decompression per 1000 stroke episodes of the same age and among strokes with coded brain oedema, in-hospital mortality and discharge destination by age, alternative case definitions (coded oedema, supratentorial access, posterior fossa markers), mortality under assumed deaths after transfer, age-standardised and age-adjusted change over time with a decomposition of annual change, and thrombectomy coded in the same episode. Version 2.0.0 adds data year 2025, excludes venous infarction (I63.6) from the primary analysis and re-extracts all years with exact age-band counts; the version 1 files are retained. No individual-level data are included.</p>",
   "creators": [
     {
       "name": "Lawson McLean, Aaron",
@@ -18,5 +18,5 @@
     "InEK DatenBrowser"
   ],
   "access_right": "open",
-  "version": "1.2.0"
+  "version": "2.0.0"
 }

@@ -1,0 +1,49 @@
+definition,age_band,episodes,stroke_episodes,per_1000,lcl,ucl
+Primary: arterial infarction with decompression,<40,456,26065,17.495,15.926,19.177
+Primary: arterial infarction with decompression,40-49,839,52956,15.843,14.789,16.953
+Primary: arterial infarction with decompression,50-54,772,62576,12.337,11.482,13.239
+Primary: arterial infarction with decompression,55-59,1127,106699,10.562,9.955,11.198
+Primary: arterial infarction with decompression,60-64,1184,148183,7.99,7.541,8.459
+Primary: arterial infarction with decompression,65-74,1570,389959,4.026,3.829,4.23
+Primary: arterial infarction with decompression,75-79,291,249951,1.164,1.034,1.306
+Primary: arterial infarction with decompression,80+,142,713589,0.199,0.168,0.235
+With coded brain compression or oedema,<40,320,26065,12.277,10.969,13.699
+With coded brain compression or oedema,40-49,581,52956,10.971,10.097,11.901
+With coded brain compression or oedema,50-54,517,62576,8.262,7.565,9.006
+With coded brain compression or oedema,55-59,772,106699,7.235,6.734,7.764
+With coded brain compression or oedema,60-64,806,148183,5.439,5.07,5.828
+With coded brain compression or oedema,65-74,1003,389959,2.572,2.415,2.736
+With coded brain compression or oedema,75-79,191,249951,0.764,0.66,0.881
+With coded brain compression or oedema,80+,88,713589,0.123,0.099,0.152
+Without coded brain compression or oedema,<40,136,26065,5.218,4.378,6.172
+Without coded brain compression or oedema,40-49,258,52956,4.872,4.296,5.504
+Without coded brain compression or oedema,50-54,255,62576,4.075,3.59,4.607
+Without coded brain compression or oedema,55-59,355,106699,3.327,2.99,3.692
+Without coded brain compression or oedema,60-64,378,148183,2.551,2.3,2.821
+Without coded brain compression or oedema,65-74,567,389959,1.454,1.337,1.579
+Without coded brain compression or oedema,75-79,100,249951,0.4,0.326,0.487
+Without coded brain compression or oedema,80+,54,713589,0.076,0.057,0.099
+Excluding posterior fossa markers,<40,405,26065,15.538,14.061,17.128
+Excluding posterior fossa markers,40-49,755,52956,14.257,13.258,15.311
+Excluding posterior fossa markers,50-54,700,62576,11.186,10.373,12.047
+Excluding posterior fossa markers,55-59,1029,106699,9.644,9.064,10.252
+Excluding posterior fossa markers,60-64,1061,148183,7.16,6.736,7.604
+Excluding posterior fossa markers,65-74,1334,389959,3.421,3.24,3.609
+Excluding posterior fossa markers,75-79,196,249951,0.784,0.678,0.902
+Excluding posterior fossa markers,80+,77,713589,0.108,0.085,0.135
+Posterior fossa marker present,<40,51,26065,1.957,1.457,2.573
+Posterior fossa marker present,40-49,84,52956,1.586,1.265,1.964
+Posterior fossa marker present,50-54,72,62576,1.151,0.9,1.449
+Posterior fossa marker present,55-59,98,106699,0.918,0.746,1.119
+Posterior fossa marker present,60-64,123,148183,0.83,0.69,0.99
+Posterior fossa marker present,65-74,236,389959,0.605,0.53,0.688
+Posterior fossa marker present,75-79,95,249951,0.38,0.307,0.465
+Posterior fossa marker present,80+,65,713589,0.091,0.07,0.116
+Supratentorial access code present,<40,196,26065,7.52,6.504,8.649
+Supratentorial access code present,40-49,408,52956,7.705,6.975,8.49
+Supratentorial access code present,50-54,362,62576,5.785,5.204,6.413
+Supratentorial access code present,55-59,536,106699,5.023,4.607,5.467
+Supratentorial access code present,60-64,558,148183,3.766,3.46,4.091
+Supratentorial access code present,65-74,640,389959,1.641,1.516,1.773
+Supratentorial access code present,75-79,93,249951,0.372,0.3,0.456
+Supratentorial access code present,80+,37,713589,0.052,0.037,0.071

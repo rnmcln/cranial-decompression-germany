@@ -1,0 +1,7 @@
+definition,episodes,pct_of_primary,aged_60plus_pct,per_1000_all,per_1000_lt60,per_1000_ge60,ratio_lt60_ge60,ratio_lcl,ratio_ucl,deaths,mortality_pct,mortality_lt60,mortality_ge60,transfer_pct
+Primary: arterial infarction with decompression,6381,100.0,49.9,3.65,12.86,2.12,6.06,5.77,6.37,1597,25.0,19.8,30.3,41.0
+With coded brain compression or oedema,4278,67.0,48.8,2.44,8.82,1.39,6.34,5.97,6.74,1143,26.7,22.1,31.6,40.0
+Without coded brain compression or oedema,2103,33.0,52.3,1.2,4.04,0.73,5.53,5.07,6.02,454,21.6,14.8,27.8,42.9
+Excluding posterior fossa markers,5557,87.1,48.0,3.18,11.64,1.78,6.55,6.21,6.9,1422,25.6,20.1,31.6,41.9
+Posterior fossa marker present,824,12.9,63.0,0.47,1.23,0.35,3.55,3.09,4.09,175,21.2,17.0,23.7,34.8
+Supratentorial access code present,2830,44.4,46.9,1.62,6.05,0.88,6.84,6.35,7.36,714,25.2,19.9,31.2,42.8

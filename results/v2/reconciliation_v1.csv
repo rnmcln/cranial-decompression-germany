@@ -1,0 +1,7 @@
+year,v1_cohort_all_I63,arterial_cohort,venous_cohort,consistent,v1_denominator_all_I63,arterial_denominator,venous_principal_episodes
+2019,941,940,<4,True,258750,258587,163
+2020,893,892,<4,True,243111,242949,162
+2021,975,968,7,True,247085,246919,166
+2022,855,853,<4,True,241764,241638,126
+2023,937,935,<4,True,249495,249361,134
+2024,897,896,<4,True,253980,253847,133

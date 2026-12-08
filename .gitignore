@@ -3,3 +3,5 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 .venv/
+figures/v2/*.tiff
+figures/v2/*.eps

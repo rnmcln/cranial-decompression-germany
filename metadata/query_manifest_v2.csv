@@ -1,0 +1,27 @@
+query_id,principal_diagnosis,secondary_diagnosis,procedure,further_procedure,discharge_reason,content
+A01,ART,-,-,-,-,reference population: episodes with a principal diagnosis of arterial cerebral infarction
+A02,ART,-,5-012.0,-,-,primary cohort: arterial cerebral infarction with cranial decompression
+A03,ART,-,5-012.0,-,07,deaths in the primary cohort
+A04,ART,-,5-012.0,-,06 08 29,transfers to another hospital (including within a cooperation and ventilated transfers)
+A05,ART,-,5-012.0,-,09,discharges to a rehabilitation facility
+A06,ART,-,5-012.0,-,10,discharges to a nursing facility
+A07,ART,-,5-012.0,-,06,transfers with reason 06 only (comparability with the 2019-2024 definition)
+E01,ART,G93.5 G93.6,-,-,-,reference population with coded brain compression or cerebral oedema
+E02,ART,G93.5 G93.6,5-012.0,-,-,primary cohort with coded brain compression or cerebral oedema
+E03,ART,G93.5 G93.6,5-012.0,-,07,deaths within E02
+E04,ART,G93.5 G93.6,5-012.0,-,06 08 29,transfers within E02
+PS,ART,-,5-012.0,5-010.04 5-010.14,-,primary cohort with a suboccipital access code
+PS7,ART,-,5-012.0,5-010.04 5-010.14,07,deaths within PS
+PSTR,ART,-,5-012.0,5-010.04 5-010.14,06 08 29,transfers within PS
+PG,ART,G46.4,5-012.0,-,-,primary cohort with cerebellar syndrome (G46.4)
+PG7,ART,G46.4,5-012.0,-,07,deaths within PG
+PGTR,ART,G46.4,5-012.0,-,06 08 29,transfers within PG
+PGS,ART,G46.4,5-012.0,5-010.04 5-010.14,-,primary cohort with both posterior fossa markers
+PGS7,ART,G46.4,5-012.0,5-010.04 5-010.14,07,deaths within PGS
+PGSTR,ART,G46.4,5-012.0,5-010.04 5-010.14,06 08 29,transfers within PGS
+H,ART,-,5-012.0,5-010.00 5-010.01 5-010.02 5-010.03 5-010.10 5-010.11 5-010.12 5-010.13,-,primary cohort with a supratentorial access code
+H7,ART,-,5-012.0,5-010.00 5-010.01 5-010.02 5-010.03 5-010.10 5-010.11 5-010.12 5-010.13,07,deaths within H
+HTR,ART,-,5-012.0,5-010.00 5-010.01 5-010.02 5-010.03 5-010.10 5-010.11 5-010.12 5-010.13,06 08 29,transfers within H
+T01,ART,-,8-836.80,-,-,reference population with intracranial thrombectomy
+T02,ART,-,5-012.0,8-836.80,-,primary cohort with intracranial thrombectomy
+V02,I63.6,-,5-012.0,-,-,decompression episodes with venous infarction (excluded from the primary cohort)
